@@ -1,6 +1,6 @@
 module github.com/bittorrent/go-btfs
 
-go 1.23.0
+go 1.24
 
 require (
 	bazil.org/fuse v0.0.0-20200117225306-7b5117fecadc
@@ -99,7 +99,7 @@ require (
 	github.com/multiformats/go-multiaddr v0.13.0
 	github.com/multiformats/go-multiaddr-dns v0.3.1
 	github.com/multiformats/go-multibase v0.2.0
-	github.com/multiformats/go-multicodec v0.9.0
+	github.com/multiformats/go-multicodec v0.10.0
 	github.com/multiformats/go-multihash v0.2.3
 	github.com/opentracing/opentracing-go v1.2.0
 	github.com/orcaman/concurrent-map v0.0.0-20190826125027-8c72a8bb44f6
