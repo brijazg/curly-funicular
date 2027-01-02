@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build unit-test image
         run: docker build --pull -f Dockerfile.unit_testing -t btfs:make_unit .
